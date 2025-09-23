@@ -1,0 +1,55 @@
+# Archivos de compilación
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+[Tt]emp/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+
+# Archivos de usuario de Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Configuración local
+.vs/
+*.dbmdl
+*.jfm
+*.local
+*.ldf
+*.mdf
+
+# Archivos de dependencias NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Archivos temporales
+*.tmp
+*.bak
+*.backup
+*.old
+*.orig
+
+# Archivos de publicación
+publish/
+*.Publish.xml
+*.pubxml
+*.pubxml.user
+
+# Otros
+_ReSharper*/
+*.resharper
+*.DotSettings.user
+*.vspscc
+*.vssscc
